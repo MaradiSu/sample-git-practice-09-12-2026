@@ -1,4 +1,4 @@
-# Project Title
+#GIT Essentials Week
 
 A brief, one-sentence description of what your project does and who it is for.
 
